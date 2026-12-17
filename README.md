@@ -34,12 +34,6 @@ ES 006: Login
 
 --> Database
 
-ES 007: Storico login
-
---> Client
-
---> Server
-
 ES 008: Simulazione verifica
 
 --> Client
